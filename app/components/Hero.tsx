@@ -102,7 +102,7 @@ export default function Hero() {
           <div className="absolute top-[40%] right-[30%] w-[300px] h-[300px] rounded-full bg-purple-100/10 blur-[100px]" />
         </div>
 
-        <div className="w-full h-full flex flex-col justify-center px-8 md:px-16 lg:px-24 z-10 relative pt-[10vh] md:pt-[15vh] min-h-screen">
+        <div className="w-full h-full flex flex-col justify-center px-6 sm:px-8 md:px-16 lg:px-24 z-10 relative pt-[10vh] md:pt-[15vh] min-h-screen">
           <motion.div 
             className="max-w-3xl"
             variants={staggerContainer}

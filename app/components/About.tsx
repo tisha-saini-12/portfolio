@@ -35,7 +35,7 @@ export default function About() {
         >
           {/* Left Column: Avatar */}
           <motion.div variants={aboutImageVariants} className="lg:col-span-5 flex justify-center lg:justify-start lg:-ml-26 relative">
-            <div className="relative w-72 h-72 md:w-96 md:h-96 lg:w-[500px] lg:h-[500px]">
+            <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-96 md:h-96 lg:w-[500px] lg:h-[500px]">
               <Image
                 src="/tisha-avatar.png"
                 alt="Tisha Saini"
@@ -63,7 +63,7 @@ export default function About() {
             <div>
               <motion.h2
                 variants={aboutHeadingVariants}
-                className="text-5xl md:text-6xl font-bold text-white tracking-wide"
+                className="text-4xl sm:text-5xl md:text-6xl font-bold text-white tracking-wide"
                 style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
               >
                 About<span className="italic font-medium text-violet-400"> Me</span>.

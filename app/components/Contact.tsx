@@ -57,7 +57,7 @@ export default function Contact() {
           
           <motion.h2 
             variants={headingVariants}
-            className="text-5xl md:text-6xl font-bold text-white tracking-wide mb-3"
+            className="text-4xl sm:text-5xl md:text-6xl font-bold text-white tracking-wide mb-3"
           >
             Let's <span className="text-violet-400">Connect</span>
           </motion.h2>

@@ -118,7 +118,7 @@ export default function Skills() {
           </motion.div>
           <motion.h2
             variants={headingVariants}
-            className="text-5xl md:text-6xl font-bold text-white tracking-wide mb-4 whitespace-nowrap"
+            className="text-4xl sm:text-5xl md:text-6xl font-bold text-white tracking-wide mb-4 whitespace-nowrap"
             style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
           >
             Skills <span className="text-violet-500 italic font-medium">&</span> Expertise

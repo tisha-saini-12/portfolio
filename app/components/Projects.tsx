@@ -78,7 +78,7 @@ const Card = ({
   return (
     <div
       ref={containerRef}
-      className={`h-[100vh] flex items-center justify-center sticky top-24 md:top-32 ${isLast ? "mb-0" : "mb-[25vh] md:mb-[40vh]"}`}
+      className={`md:h-[100vh] flex items-center justify-center md:sticky top-24 md:top-32 ${isLast ? "mb-10 md:mb-0" : "mb-[10vh] md:mb-[40vh]"}`}
     >
       <motion.div
         style={{
@@ -182,7 +182,7 @@ export default function Projects() {
         >
           <motion.h2
             variants={headingVariants}
-            className="text-5xl md:text-6xl font-bold text-white tracking-wide mb-4"
+            className="text-4xl sm:text-5xl md:text-6xl font-bold text-white tracking-wide mb-4"
             style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}
           >
             My<span className="italic font-extrabold text-violet-400"> Projects</span>
