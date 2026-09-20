@@ -7,26 +7,31 @@ import Image from "next/image";
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [visible, setVisible] = useState(true);
-  const [lastScrollY, setLastScrollY] = useState(0);
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
+    let prevScrollY = window.scrollY;
+
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
       setScrolled(currentScrollY > 20);
 
-      // Hide on scroll down, show on scroll up
-      if (currentScrollY > lastScrollY && currentScrollY > 100) {
+      if (currentScrollY <= 50) {
+        setVisible(true);
+      } else if (currentScrollY > prevScrollY + 5) {
+        // Hide when scrolling down
         setVisible(false);
-      } else {
+      } else if (currentScrollY < prevScrollY - 5) {
+        // Show when scrolling up
         setVisible(true);
       }
-      setLastScrollY(currentScrollY);
+
+      prevScrollY = currentScrollY;
     };
 
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
-  }, [lastScrollY]);
+  }, []);
 
   const navLinks = [
     { label: "About", href: "#about" },
@@ -40,11 +45,15 @@ export default function Navbar() {
     <motion.header
       initial={{ y: -100, opacity: 0 }}
       animate={{
-        y: visible ? 0 : -100,
-        opacity: visible ? 1 : 0
+        y: visible || mobileOpen ? 0 : -100,
+        opacity: visible || mobileOpen ? 1 : 0
       }}
-      transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-      className="fixed top-0 left-0 right-0 z-50 py-3"
+      transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        scrolled
+          ? "py-3 bg-[#020617]/85 backdrop-blur-md border-b border-white/10 shadow-lg shadow-black/50"
+          : "py-4 bg-transparent"
+      }`}
     >
       <div className="max-w-[90rem] w-full mx-auto px-6 md:px-10">
         <div className="flex items-center justify-between h-20">

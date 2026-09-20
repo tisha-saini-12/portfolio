@@ -7,25 +7,25 @@ import { motion } from "framer-motion";
 export default function MobileExperience() {
   const experiences = [
     {
-      role: "FullStack Developer Intern",
+      role: "Full-Stack Developer Intern",
       company: "Lawdocs",
-      period: "Dec 2025 – Present",
+      period: "Dec 2025 – Jul 2026",
       bullets: [
-        "Developed Compliance Management System and Loan Management System.",
-        "Built responsive 3+ web applications and 10+ dashboards.",
-        "Designed REST APIs and managed backend databases."
+        "Architected Compliance Management System, Loan Origination System (LOS), and LMS for NBFCs.",
+        "Shipped 3+ production web apps and 10+ interactive dashboards with React.js, TypeScript, MongoDB & Supabase.",
+        "Designed REST APIs and optimized database queries, accelerating workflow automation reliability."
       ],
-      tech: ["React.js", "TypeScript", "MongoDB", "Supabase", "REST APIs"],
+      tech: ["React.js", "TypeScript", "Node.js", "MongoDB", "Supabase", "REST APIs"],
     },
     {
-      role: "FullStack Developer Intern",
+      role: "Full-Stack Developer Intern",
       company: "Grass Solutions",
-      period: "June 2025 – July 2025",
+      period: "Jun 2025 – Jul 2025",
       bullets: [
-        "Developed MERN stack web applications.",
-        "Built responsive UIs and integrated REST APIs."
+        "Built and deployed full-stack web applications on the MERN stack from requirement to production.",
+        "Engineered reusable UI modules and integrated REST APIs, cutting feature development time."
       ],
-      tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
+      tech: ["React.js", "Node.js", "MongoDB", "REST APIs"],
     }
   ];
 

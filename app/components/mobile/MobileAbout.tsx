@@ -28,13 +28,13 @@ export default function MobileAbout() {
 
         <div className="space-y-5 text-white/60 font-light text-[15px] leading-relaxed">
           <p>
-            <strong className="text-white font-normal">I'm Tisha Saini</strong>, a Software Developer passionate about building scalable web applications and intuitive user experiences. I specialize in <strong className="text-white/90 font-normal">React, Next.js, Node.js, TypeScript, and MongoDB</strong>.
+            <strong className="text-white font-normal">I'm Tisha Saini</strong>, a Software Developer with ~1 year of experience building full-stack web applications using <strong className="text-white/90 font-normal">React.js, Next.js, Node.js, TypeScript, MongoDB, Supabase, and REST APIs</strong>.
           </p>
           <p>
-            At <strong className="text-white font-normal">LawDocs</strong>, I develop NBFC Compliance Software, loan management dashboards, and AI-powered legal workflow solutions.
+            At <strong className="text-white font-normal">Lawdocs</strong>, I architected Compliance Management Systems (CMS), Loan Origination Systems (LOS), and Loan Management Systems (LMS) for NBFCs.
           </p>
           <p>
-            <strong className="text-violet-400 font-normal">I'm currently open to full-time Software Developer opportunities.</strong>
+            <strong className="text-violet-400 font-normal">I'm open to full-time Software Developer opportunities.</strong>
           </p>
         </div>
 

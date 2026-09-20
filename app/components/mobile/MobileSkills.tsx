@@ -17,19 +17,24 @@ export default function MobileSkills() {
       skills: ["React.js", "Next.js", "HTML5", "CSS3", "Tailwind CSS"],
     },
     {
-      title: "Backend & Databases",
+      title: "Backend Development & DB",
       icon: <Database className="w-5 h-5 text-violet-400" />,
-      skills: ["Node.js", "Express.js", "REST API Design", "MongoDB", "Supabase"],
+      skills: ["Node.js", "REST APIs Design & Integration", "MongoDB", "Supabase"],
     },
     {
-      title: "Tools & Workflows",
+      title: "Developer Tools & Cloud",
       icon: <Wrench className="w-5 h-5 text-violet-400" />,
-      skills: ["Git", "GitHub", "Postman", "VS Code", "Vercel"],
+      skills: ["Git", "GitHub", "Postman", "VS Code", "Vercel", "Cloud Deployment", "CI/CD Basics"],
     },
     {
-      title: "AI Tools",
+      title: "AI-Assisted Development",
       icon: <Sparkles className="w-5 h-5 text-violet-400" />,
-      skills: ["ClaudeCode", "Gemini API", "Prompt Engineering"],
+      skills: ["Claude Code", "Google Antigravity", "Gemini API", "Prompt Engineering"],
+    },
+    {
+      title: "Core Concepts & Soft Skills",
+      icon: <LayoutTemplate className="w-5 h-5 text-violet-400" />,
+      skills: ["API Integration", "Responsive Web Design", "UI/UX Design", "SEO & GEO Optimization", "Problem Solving", "Communication", "Team Collaboration", "Adaptability", "Time Management"],
     },
   ];
 

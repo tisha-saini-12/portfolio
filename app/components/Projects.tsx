@@ -15,42 +15,29 @@ import { getTechIcon } from "../utils/techIcons";
 // The project data updated to the user's real projects
 const projectsData = [
   {
-    num: "01 ",
+    num: "01",
     category: "Full Stack Developer",
-    title: "FinTech & LegalTech Platform",
+    title: "FinTech & LegalTech Platform (Compliance Tool, LOS & LMS)",
     liveLink: "https://www.lawdocscomply.com",
-    description: "Built a full stack Compliance Management Software, Loan Origination System (LOS), and Loan Management System (LMS) for NBFCs and regulated entities. Dynamic dashboards, workflow automation, and compliance tracking modules end-to-end.",
+    description: "Delivered an end-to-end Compliance Management, LOS, and LMS platform now live in production, replacing manual paperwork with dynamic dashboards and automated compliance tracking for NBFC clients.",
     features: [
-      "Integrated REST API and managed MongoDB/Supabase databases for efficient, secure data processing.",
-      "Implemented secure, scalable features to streamline core business operations."
+      "Architected the REST APIs layer and MongoDB/Supabase data models supporting the platform, enabling secure processing of sensitive financial records at scale.",
+      "Hardened authentication and data-handling features to meet regulatory security expectations, reducing manual review steps in core business operations."
     ],
-    tech: ["React.js", "Next.js", "TypeScript", "JavaScript", "Node.js", "UI-UX", "MongoDB", "Supabase", "REST API", "MFA", "GitHub", "Git", "Railway", "SEO/GEO", "Prompt enginnering", "claude/gemini/chatgpt"],
+    tech: ["React.js", "TypeScript", "Node.js", "MongoDB", "Supabase", "REST APIs"],
     image: "/lawdocs-dashboard.png",
   },
   {
     num: "02",
     category: "Full Stack Developer",
-    title: "RBI-Compliant NBFC Website",
+    title: "AI Interview Preparation Platform",
     liveLink: "#",
-    description: "Developed a full stack, responsive corporate website aligned with RBI guidelines and regulatory requirements.",
+    description: "Built an AI-powered interview preparation platform featuring mock interviews, resume ATS analysis, and company-specific interview practice.",
     features: [
-      "Implemented customer information pages, disclosure sections, and a mobile-friendly UI.",
-      "Optimized website performance, SEO, and accessibility for improved user experience."
+      "Integrated Gemini API to generate personalized interview questions and provide real-time feedback on candidate responses.",
+      "Developed secure authentication, REST APIs, and a personalized progress dashboard using MongoDB."
     ],
-    tech: ["Next.js", "MongoDB", "Clerk", "Typescript", "GitHub", "Git", "Railway"],
-    image: "",
-  },
-  {
-    num: "03",
-    category: "Frontend Developer",
-    title: "Resume Builder",
-    liveLink: "#",
-    description: "Developed a dynamic resume builder application allowing users to easily create, customize, and export professional resumes.",
-    features: [
-      "Implemented real-time preview and seamless export functionality.",
-      "Ensured a highly responsive and interactive user interface."
-    ],
-    tech: ["Next.js", "React.js", "JavaScript", "Tailwind CSS", "Supabase", "GitHub", "Git", "FramerMotion", "Vercel"],
+    tech: ["Next.js", "React.js", "TypeScript", "Node.js", "MongoDB", "Gemini API", "Tailwind CSS"],
     image: "",
   },
 ];

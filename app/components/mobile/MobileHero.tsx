@@ -25,7 +25,7 @@ export default function MobileHero() {
         </h1>
         
         <p className="text-white/60 font-light text-base leading-relaxed mt-2 max-w-sm">
-          From vision to deployment, I build intelligent digital products that merge scalable engineering, AI integration, and user experiences.
+          Full-stack Software Developer building scalable web applications using React.js, Next.js, Node.js, TypeScript, MongoDB, Supabase, and REST APIs.
         </p>
 
         <div className="flex flex-col w-full gap-3 mt-8">

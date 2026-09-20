@@ -13,26 +13,26 @@ import {
 export default function Experience() {
   const experiences = [
     {
-      role: "FullStack Developer Intern",
+      role: "Full-Stack Developer Intern",
       company: "Lawdocs",
-      period: "Dec 2025 – Present",
+      period: "Dec 2025 – Jul 2026",
       bullets: [
-        "Developed and maintained a Compliance Management System, Loan Origination System (LOS), and Loan Management System (LMS) for NBFCs and other regulated financial entities.",
-        "Built responsive 3+ web applications, 10+ dashboards, and dynamic forms as a full stack developer using React.js, TypeScript, MongoDB, and Supabase.",
-        "Designed and integrated REST APIs and managed backend databases to support efficient data processing and workflow automation.",
-        "Collaborated cross-functionally with development teams to ship scalable, secure, and user-friendly software solutions on schedule."
+        "Architected a Compliance Management System, Loan Origination System (LOS), and Loan Management System (LMS) for NBFCs, streamlining manual compliance tracking through automated workflows.",
+        "Shipped 3+ production web applications and 10+ interactive dashboards using React.js, TypeScript, MongoDB, and Supabase, enabling regulated financial clients to process loan data end-to-end without manual spreadsheets.",
+        "Designed and integrated REST APIs and optimized backend database queries, reducing data processing time and improving workflow automation reliability.",
+        "Partnered with cross-functional teams of developers and product stakeholders to deliver scalable, secure, and user-friendly software solutions on schedule."
       ],
-      tech: ["React.js", "TypeScript", "JavaScript", "SEO/Geo", "MongoDB", "Supabase", "REST APIs", "Github", "Api integration", "AI implementation", "Prompt engineering", "UI-UX designer"],
+      tech: ["React.js", "TypeScript", "Next.js", "Node.js", "MongoDB", "Supabase", "REST APIs", "Claude Code", "Google Antigravity", "Gemini API", "SEO/GEO Optimization"],
     },
     {
-      role: "FullStack Developer Intern",
+      role: "Full-Stack Developer Intern",
       company: "Grass Solutions",
-      period: "June 2025 – July 2025",
+      period: "Jun 2025 – Jul 2025",
       bullets: [
-        "Developed and maintained full-stack web applications using the MERN stack (MongoDB, Express.js, React.js, Node.js).",
-        "Built responsive, component-based user interfaces and integrated REST APIs for seamless end-to-end functionality."
+        "Built and deployed full-stack web applications on the MERN stack (MongoDB, React.js, Node.js), taking features from requirement to production.",
+        "Engineered reusable, component-based UI modules and integrated REST APIs, cutting frontend development time for new features."
       ],
-      tech: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs"],
+      tech: ["React.js", "Node.js", "MongoDB", "JavaScript", "REST APIs"],
     }
   ];
 

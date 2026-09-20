@@ -137,7 +137,7 @@ export default function Hero() {
               variants={headingVariants}
               className="text-lg md:text-2xl font-light text-white/70 tracking-wide mb-6"
             >
-              A <span style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontStyle: 'italic' }} className="font-medium text-white">Software Developer</span> based in India.
+              A <span style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontStyle: 'italic' }} className="font-medium text-white">Software Developer</span> based in Jaipur, Rajasthan.
             </motion.h2>
 
             {/* Description */}
@@ -145,7 +145,7 @@ export default function Hero() {
               variants={paragraphVariants}
               className="text-white/40 font-light text-base md:text-lg leading-relaxed max-w-2xl mb-10"
             >
-              From vision to deployment, I build intelligent digital products that merge scalable engineering, AI integration, and user experiences into seamless solutions.
+              Full-stack Software Developer with experience building scalable web applications using React.js, Next.js, Node.js, TypeScript, MongoDB, Supabase, and REST APIs for regulated financial platforms.
             </motion.p>
 
             <motion.div

@@ -75,13 +75,13 @@ export default function About() {
               className="space-y-4 text-white/60 font-light text-base md:text-lg leading-snug max-w-2xl"
             >
               <p>
-                <strong className="text-white font-normal">I&apos;m Tisha Saini</strong>, a Software Developer passionate about building scalable web applications and intuitive user experiences. I specialize in <strong className="text-white/90 font-normal">React, Next.js, Node.js, TypeScript, and MongoDB</strong>, with a focus on clean, maintainable code and modern web development.
+                <strong className="text-white font-normal">I&apos;m Tisha Saini</strong>, a Software Developer with approximately 1 year of experience building full-stack web applications using <strong className="text-white/90 font-normal">React.js, Next.js, Node.js, TypeScript, MongoDB, Supabase, and REST APIs</strong>. Skilled in developing scalable applications and designing efficient database solutions for regulated financial platforms.
               </p>
               <p>
-                At <strong className="text-white font-normal">LawDocs</strong>, I develop NBFC Compliance Software, loan management dashboards, and AI-powered legal workflow solutions, creating scalable and user-friendly applications.
+                At <strong className="text-white font-normal">Lawdocs</strong>, I architected Compliance Management Systems, Loan Origination Systems (LOS), and Loan Management Systems (LMS) for NBFCs, delivering production applications and 10+ interactive dashboards.
               </p>
               <p>
-                I&apos;m passionate about writing clean, efficient code and continuously learning modern technologies. <strong className="text-violet-400 font-normal">I&apos;m currently open to full-time Software Developer opportunities</strong> where I can contribute to impactful products and grow as an engineer.
+                Passionate about building reliable, user-focused software and integrating modern AI-assisted development workflows. <strong className="text-violet-400 font-normal">I&apos;m open to full-time Software Developer opportunities</strong> where I can contribute to impactful products.
               </p>
             </motion.div>
 

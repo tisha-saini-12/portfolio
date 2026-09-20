@@ -147,9 +147,9 @@ export default function EducationAchievements() {
                   <Search className="w-4 h-4 text-violet-500" />
                 </div>
                 <div>
-                  <h4 className="text-white font-bold text-[15px] mb-2 tracking-wide">SEO & GEO Optimization Expert</h4>
+                  <h4 className="text-white font-bold text-[15px] mb-2 tracking-wide">SEO & GEO Optimization</h4>
                   <p className="text-zinc-400 text-[13px] leading-relaxed">
-                    Implemented advanced Search Engine Optimization and Generative Engine Optimization (GEO) strategies to improve application visibility across traditional search models and AI search agents.
+                    Improved organic and AI-driven search visibility by implementing SEO and GEO (Generative Engine Optimization) strategies, increasing discoverability across traditional and AI search platforms.
                   </p>
                 </div>
               </motion.div>
@@ -162,20 +162,7 @@ export default function EducationAchievements() {
                 <div>
                   <h4 className="text-white font-bold text-[15px] mb-2 tracking-wide">AI-Assisted Workflows</h4>
                   <p className="text-zinc-400 text-[13px] leading-relaxed">
-                    Applied prompt engineering guidelines and advanced AI models (ClaudeCode, Gemini, Antigravity) to optimize writing, testing, and debugging processes.
-                  </p>
-                </div>
-              </motion.div>
-
-              {/* Ach 3 */}
-              <motion.div variants={cardVariants} className="flex gap-4">
-                <div className="w-10 h-10 rounded-full bg-[#13161c] flex items-center justify-center border border-zinc-800/80 shrink-0 mt-1">
-                  <Code2 className="w-4 h-4 text-violet-500" />
-                </div>
-                <div>
-                  <h4 className="text-white font-bold text-[15px] mb-2 tracking-wide">Full Stack Development</h4>
-                  <p className="text-zinc-400 text-[13px] leading-relaxed">
-                    Built scalable and responsive web applications using modern technologies like React, Next.js, Node.js, TypeScript, and MongoDB.
+                    Adopted AI-assisted development and prompt engineering workflows, speeding up routine coding and debugging while maintaining code quality.
                   </p>
                 </div>
               </motion.div>
